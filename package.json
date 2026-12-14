@@ -27,11 +27,11 @@
   },
   "homepage": "https://github.com/lpre-ys/js-to-tkcode#readme",
   "dependencies": {
-    "chokidar": "^6.0.0",
+    "chokidar": "^6.0.1",
     "escodegen": "^2.1.0",
     "fs": "0.0.2",
     "fs-readdir-recursive": "^1.1.0",
-    "js-yaml": "^5.5.0",
+    "js-yaml": "^5.6.0",
     "md5": "^2.3.0",
     "md5-file": "^5.0.0",
     "minimist": "^1.2.5",
@@ -51,7 +51,7 @@
     "serialize-javascript": "^7.1.3",
     "sinon": "^22.1.0",
     "webpack": "^5.113.0",
-    "webpack-cli": "^7.3.1"
+    "webpack-cli": "^7.3.3"
   },
   "overrides": {
     "diff": "^8.0.3",
